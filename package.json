@@ -1,0 +1,20 @@
+{
+  "name": "perch",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fetch-models": "node scripts/fetch-models.mjs",
+    "predev": "node scripts/fetch-models.mjs",
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "prebuild": "node scripts/fetch-models.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
